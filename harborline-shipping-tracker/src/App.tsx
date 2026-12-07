@@ -1,4 +1,4 @@
-import { FormEvent, useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useState, type FormEvent } from "react";
 import {
   Anchor, ArrowRight, Box, CheckCircle2, CircleHelp, ClipboardList,
   LogOut, MapPin, Menu, MessageSquare, PackageSearch, Plus, RefreshCw,
@@ -8,8 +8,8 @@ import { MapContainer, Marker, Polyline, Popup, TileLayer } from "react-leaflet"
 import L from "leaflet";
 import "leaflet/dist/leaflet.css";
 import {
-  formatDate, formatDateTime, isSupabaseConfigured, SHIPMENT_STATUSES,
-  Shipment, ShipmentEvent, ShipmentStatus, supabase,
+  formatDate, formatDateTime, isSupabaseConfigured, SHIPMENT_STATUSES, supabase,
+  type Shipment, type ShipmentEvent, type ShipmentStatus,
 } from "./lib";
 
 type Page = "Home" | "Tracking" | "Feedback" | "FAQ" | "Admin";
